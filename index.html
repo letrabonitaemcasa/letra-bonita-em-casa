@@ -4,12 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Letra Bonita em Casa | Fichas para treinar letra cursiva</title>
-<meta name="description" content="Fichas em PDF prontas para imprimir para a criança treinar a letra cursiva em casa, do 1º ao 6º ano. 15 fichas em 3 módulos, acesso imediato.">
+<meta name="description" content="15 fichas em PDF prontas para imprimir: treino guiado de letra cursiva do 1º ao 6º ano, em 10 a 15 minutos por dia. Acesso imediato, garantia de 7 dias.">
 <meta property="og:title" content="Letra Bonita em Casa">
 <meta property="og:description" content="Treino de letra cursiva com fichas pontilhadas para cobrir, sílabas, frases e desafio de 30 dias.">
 <meta property="og:image" content="assets/capa.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="assets/capa.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,600&display=swap" rel="stylesheet">
 <!-- Meta Pixel: somente PageView. Checkout e compra ficam com a Kiwify. -->
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -20,153 +23,455 @@ document,'script','https://connect.facebook.net/en_US/fbevents.js');
 fbq('init','1652239789453121');fbq('track','PageView');
 </script>
 <style>
-:root{--creme:#FFF7E8;--marinho:#173F5F;--teal:#1B9AAA;--coral:#FF6B6B;--amarelo:#FFC857;--texto:#243447;--cinza:#5B6B7B;--linha:#E3DCCB}
+:root{
+  --creme:#FFF8EC; --papel:#FFFDF7; --marinho:#14324F; --marinho2:#0E2740;
+  --teal:#128C9B; --teal-claro:#E2F4F4; --coral:#F95D5D; --coral-esc:#E04444;
+  --amarelo:#FFBE3C; --amarelo-claro:#FFF0CF; --texto:#2A3B4D; --cinza:#61758A;
+  --linha:#E9DFC9; --sombra:0 20px 50px rgba(20,50,79,.14); --raio:26px;
+}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:ui-rounded,"Nunito","Segoe UI",system-ui,-apple-system,Arial,sans-serif;background:var(--creme);color:var(--texto);line-height:1.55}
+html{scroll-behavior:smooth}
+body{font-family:"Nunito",system-ui,sans-serif;background:var(--creme);color:var(--texto);line-height:1.6;overflow-x:hidden}
 img{max-width:100%;display:block}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-.topo{background:var(--teal);color:#fff;text-align:center;padding:14px 20px;font-weight:800;letter-spacing:.04em;font-size:.92rem}
-.hero{padding:44px 0 36px;text-align:center}
-.pontos{display:flex;gap:14px;justify-content:center;margin-bottom:22px}
-.pontos span{width:26px;height:26px;border-radius:50%}
-h1{color:var(--marinho);font-size:clamp(2.4rem,7vw,4.2rem);line-height:1.05;font-weight:900}
-.sub{font-size:clamp(1.05rem,2.6vw,1.35rem);color:var(--cinza);max-width:720px;margin:18px auto 0}
-.capa{width:min(460px,88vw);margin:30px auto 8px;border-radius:24px;box-shadow:0 18px 44px rgba(23,63,95,.22)}
-.preco{font-size:2rem;font-weight:900;color:var(--marinho);margin-top:18px}
-.preco small{display:block;font-size:1rem;font-weight:700;color:var(--cinza)}
-.btn{display:inline-block;background:var(--coral);color:#fff;text-decoration:none;font-weight:900;font-size:1.18rem;padding:18px 38px;border-radius:999px;margin-top:18px;box-shadow:0 10px 24px rgba(255,107,107,.4);transition:transform .15s}
-.btn:hover{transform:translateY(-2px)}
-.selo{display:inline-block;background:#fff;border:2px solid var(--amarelo);color:var(--marinho);font-weight:800;border-radius:999px;padding:7px 16px;margin-top:18px}
-section{padding:44px 0}
-h2{color:var(--marinho);font-size:clamp(1.7rem,4.5vw,2.4rem);font-weight:900;text-align:center;margin-bottom:14px}
-.lead{text-align:center;color:var(--cinza);max-width:720px;margin:0 auto 28px;font-size:1.08rem}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
-.card{background:#fff;border-radius:22px;padding:26px;box-shadow:0 8px 26px rgba(23,63,95,.09)}
-.card h3{color:var(--marinho);font-size:1.25rem;margin-bottom:10px}
-.card p,.card li{color:var(--cinza)}
-.card ul{list-style:none}
-.card li{padding:6px 0 6px 28px;position:relative}
-.card li::before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:900}
-.num{display:inline-flex;width:42px;height:42px;border-radius:50%;background:var(--teal);color:#fff;font-weight:900;align-items:center;justify-content:center;font-size:1.15rem;margin-bottom:14px}
-.card.coral .num{background:var(--coral)}
-.previa{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 8px 26px rgba(23,63,95,.09)}
-.previa img{width:100%;aspect-ratio:4/4.4;object-fit:cover;object-position:top}
-.previa figcaption{padding:16px 20px;font-weight:800;color:var(--marinho);text-align:center}
-.faixa{background:var(--marinho);color:#fff}
-.faixa h2{color:#fff}.faixa .lead{color:#C9D6DF}
-.passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;text-align:center}
-.passo{background:rgba(255,255,255,.08);border-radius:22px;padding:26px}
-.passo .num{background:var(--amarelo);color:var(--marinho)}
-.garantia{background:#fff;border:3px dashed var(--amarelo);border-radius:26px;padding:34px;text-align:center;max-width:760px;margin:0 auto}
-.garantia strong{color:var(--marinho);font-size:1.4rem}
-.resumo{max-width:640px;margin:0 auto;background:#fff;border-radius:22px;padding:28px;box-shadow:0 8px 26px rgba(23,63,95,.09)}
-.resumo li{list-style:none;padding:9px 0 9px 32px;position:relative;font-size:1.08rem}
-.resumo li::before{content:"★";position:absolute;left:2px;color:var(--amarelo)}
-.final{text-align:center}
-details{background:#fff;border-radius:16px;padding:18px 22px;margin:0 auto 12px;max-width:760px;box-shadow:0 6px 18px rgba(23,63,95,.07)}
-summary{font-weight:900;color:var(--marinho);cursor:pointer;font-size:1.05rem}
-details p{color:var(--cinza);margin-top:10px}
-footer{background:var(--marinho);color:#C9D6DF;text-align:center;padding:36px 20px}
+h1,h2,h3,.display{font-family:"Fredoka","Nunito",sans-serif;color:var(--marinho);line-height:1.12;letter-spacing:-.01em}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-weight:900;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+.eyebrow::before{content:"";width:26px;height:3px;border-radius:3px;background:var(--amarelo)}
+section{padding:84px 0}
+.sec-head{max-width:720px;margin:0 auto 48px;text-align:center}
+.sec-head .eyebrow{justify-content:center}
+.sec-head h2{font-size:clamp(2rem,4.6vw,2.9rem);font-weight:600;margin:14px 0 12px}
+.sec-head p{color:var(--cinza);font-size:1.12rem;font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(180deg,#FF7474,var(--coral) 55%,var(--coral-esc));color:#fff;text-decoration:none;font-family:"Fredoka",sans-serif;font-weight:600;font-size:1.18rem;padding:18px 36px;border-radius:999px;box-shadow:0 14px 30px rgba(249,93,93,.38),inset 0 1px 0 rgba(255,255,255,.45);transition:transform .18s,box-shadow .18s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 20px 38px rgba(249,93,93,.42),inset 0 1px 0 rgba(255,255,255,.45)}
+.btn:active{transform:translateY(0)}
+.btn svg{width:20px;height:20px;flex:none}
+.micro{font-size:.92rem;color:var(--cinza);font-weight:700}
+/* ---------- NAV ---------- */
+nav{position:sticky;top:0;z-index:50;background:rgba(255,248,236,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--linha)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo .aa{width:46px;height:46px;border-radius:14px;background:var(--marinho);color:#fff;display:grid;place-items:center;font-family:"Fredoka",sans-serif;font-weight:700;font-size:1.25rem;transform:rotate(-4deg)}
+.logo strong{font-family:"Fredoka",sans-serif;color:var(--marinho);font-size:1.12rem;line-height:1.1;display:block}
+.logo small{color:var(--cinza);font-weight:800;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase}
+.nav-links{display:flex;gap:30px}
+.nav-links a{color:var(--texto);text-decoration:none;font-weight:800;font-size:.98rem}
+.nav-links a:hover{color:var(--teal)}
+.nav-cta{padding:12px 24px;font-size:1rem}
+@media(max-width:820px){.nav-links{display:none}}
+/* ---------- HERO ---------- */
+.hero{position:relative;padding:64px 0 76px;background:
+  radial-gradient(700px 420px at 88% -10%,rgba(255,190,60,.32),transparent 60%),
+  radial-gradient(640px 460px at -10% 30%,rgba(18,140,155,.16),transparent 60%),
+  repeating-linear-gradient(180deg,transparent 0 43px,rgba(20,50,79,.05) 43px 44px),var(--creme)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.7rem,6vw,4.4rem);font-weight:600;margin:18px 0 20px}
+.hero h1 .marca{position:relative;white-space:nowrap;color:var(--teal)}
+.hero h1 .marca svg{position:absolute;left:0;bottom:-10px;width:100%;height:14px}
+.hero .lead{font-size:1.22rem;color:var(--cinza);font-weight:600;max-width:540px}
+.checks{list-style:none;margin:26px 0 32px;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;align-items:flex-start;font-weight:800;color:var(--marinho)}
+.checks .ok{flex:none;width:26px;height:26px;border-radius:50%;background:var(--teal-claro);display:grid;place-items:center;margin-top:1px}
+.hero-cta{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.preco-hero{font-family:"Fredoka",sans-serif}
+.preco-hero .valor{font-size:2.1rem;font-weight:700;color:var(--marinho);line-height:1}
+.preco-hero small{display:block;color:var(--cinza);font-weight:800;font-size:.85rem;margin-top:4px}
+.trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px;padding-top:24px;border-top:1px dashed var(--linha)}
+.trust div{display:flex;align-items:center;gap:9px;font-weight:800;font-size:.94rem;color:var(--cinza)}
+.trust svg{width:20px;height:20px;color:var(--teal);flex:none}
+.hero-visual{position:relative;min-height:520px}
+.folha{position:absolute;background:#fff;border-radius:18px;box-shadow:var(--sombra);overflow:hidden}
+.folha img{width:100%;height:100%;object-fit:cover;object-position:top}
+.folha-atras{width:56%;aspect-ratio:3/4.1;right:2%;top:26px;transform:rotate(7deg);opacity:.96}
+.folha-frente{width:68%;aspect-ratio:1/1.04;left:0;top:44px;transform:rotate(-3.5deg);border:8px solid #fff}
+.badge{position:absolute;display:flex;align-items:center;gap:10px;background:#fff;border-radius:16px;padding:12px 16px;box-shadow:0 16px 36px rgba(20,50,79,.18);font-weight:900;color:var(--marinho);font-size:.95rem;z-index:3}
+.badge small{display:block;color:var(--cinza);font-weight:700;font-size:.78rem}
+.badge .ic{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;flex:none}
+.badge-1{top:6px;left:2%}
+.badge-2{bottom:64px;right:0}
+.badge-3{bottom:0;left:8%}
+.forma{position:absolute;z-index:0}
+@media(max-width:940px){
+  .hero-grid{grid-template-columns:1fr;gap:44px}
+  .hero-visual{min-height:460px;max-width:520px;margin:0 auto;width:100%}
+  section{padding:60px 0}
+}
+/* ---------- FAIXA ---------- */
+.faixa{background:var(--marinho);color:#fff;overflow:hidden;padding:18px 0;transform:rotate(-1.1deg) scale(1.02)}
+.faixa-in{display:flex;gap:44px;white-space:nowrap;font-family:"Fredoka",sans-serif;font-weight:600;font-size:1.05rem;animation:rola 26s linear infinite;width:max-content}
+.faixa-in span{display:flex;align-items:center;gap:44px}
+.faixa-in i{color:var(--amarelo);font-style:normal}
+@keyframes rola{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.faixa-in{animation:none}html{scroll-behavior:auto}}
+/* ---------- DOR / MÉTODO ---------- */
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.painel{border-radius:var(--raio);padding:38px}
+.painel h3{font-size:1.55rem;font-weight:600;margin-bottom:20px}
+.painel ul{list-style:none;display:grid;gap:14px;font-weight:700}
+.painel li{display:flex;gap:12px;align-items:flex-start}
+.painel .sinal{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:.85rem;margin-top:1px}
+.dor{background:#fff;border:1px solid var(--linha)}
+.dor .sinal{background:#FFE7E7;color:var(--coral-esc)}
+.metodo{background:linear-gradient(160deg,var(--teal),#0D6E7B);color:#EAF7F7;box-shadow:var(--sombra)}
+.metodo h3{color:#fff}
+.metodo .sinal{background:rgba(255,255,255,.2);color:#fff}
+@media(max-width:820px){.duas{grid-template-columns:1fr}}
+/* ---------- PASSOS ---------- */
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;position:relative}
+.passo{background:var(--papel);border:1px solid var(--linha);border-radius:var(--raio);padding:36px 30px;text-align:left;position:relative}
+.passo .n{font-family:"Fredoka",sans-serif;font-size:3.4rem;font-weight:700;color:transparent;-webkit-text-stroke:2px var(--amarelo);line-height:1}
+.passo h3{font-size:1.35rem;font-weight:600;margin:16px 0 8px}
+.passo p{color:var(--cinza);font-weight:600}
+@media(max-width:820px){.passos{grid-template-columns:1fr}}
+/* ---------- GALERIA ---------- */
+.galeria-sec{background:var(--papel);border-block:1px solid var(--linha)}
+.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.fig{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 14px 36px rgba(20,50,79,.12);cursor:zoom-in;transition:transform .25s}
+.fig:hover{transform:translateY(-6px) rotate(-.6deg)}
+.fig .img{overflow:hidden;aspect-ratio:4/4.5}
+.fig img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .5s}
+.fig:hover img{transform:scale(1.05)}
+.fig figcaption{padding:18px 22px}
+.fig strong{font-family:"Fredoka",sans-serif;color:var(--marinho);font-size:1.12rem;display:block}
+.fig span{color:var(--cinza);font-weight:600;font-size:.95rem}
+.dica{text-align:center;margin-top:22px}
+@media(max-width:820px){.galeria{grid-template-columns:1fr;max-width:440px;margin:0 auto}}
+/* ---------- MÓDULOS ---------- */
+.modulos{max-width:860px;margin:0 auto;display:grid;gap:18px}
+.mod{background:#fff;border:1px solid var(--linha);border-radius:22px;overflow:hidden}
+.mod summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:20px;padding:26px 30px}
+.mod summary::-webkit-details-marker{display:none}
+.mod .num{flex:none;width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-family:"Fredoka",sans-serif;font-weight:700;font-size:1.5rem;color:#fff}
+.mod:nth-child(1) .num{background:var(--teal)}
+.mod:nth-child(2) .num{background:var(--coral)}
+.mod:nth-child(3) .num{background:var(--amarelo);color:var(--marinho)}
+.mod summary h3{font-size:1.4rem;font-weight:600}
+.mod summary p{color:var(--cinza);font-weight:700;font-size:.96rem}
+.mod .seta{margin-left:auto;flex:none;width:38px;height:38px;border-radius:50%;background:var(--creme);display:grid;place-items:center;transition:transform .25s;color:var(--marinho)}
+.mod[open] .seta{transform:rotate(180deg)}
+.mod .corpo{padding:4px 30px 30px 108px}
+.mod .corpo ul{list-style:none;display:grid;gap:11px}
+.mod .corpo li{display:flex;gap:12px;font-weight:700;color:var(--texto)}
+.mod .corpo li::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:var(--amarelo);margin-top:9px}
+@media(max-width:620px){.mod .corpo{padding-left:30px}.mod summary{padding:22px}}
+/* ---------- BENTO / NÚMEROS ---------- */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.stat{border-radius:var(--raio);padding:34px 28px;color:#fff;position:relative;overflow:hidden}
+.stat .big{font-family:"Fredoka",sans-serif;font-size:3.1rem;font-weight:700;line-height:1}
+.stat p{font-weight:800;margin-top:8px;opacity:.94}
+.stat::after{content:"";position:absolute;width:130px;height:130px;border-radius:50%;background:rgba(255,255,255,.14);right:-46px;bottom:-56px}
+.stat.a{background:var(--marinho)} .stat.b{background:var(--teal)}
+.stat.c{background:var(--coral)} .stat.d{background:var(--amarelo);color:var(--marinho)}
+@media(max-width:900px){.bento{grid-template-columns:1fr 1fr}}
+/* ---------- PARA QUEM ---------- */
+.quem{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.quem .card{background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:36px 30px;transition:transform .25s,box-shadow .25s}
+.quem .card:hover{transform:translateY(-6px);box-shadow:var(--sombra)}
+.quem .ic{width:62px;height:62px;border-radius:20px;display:grid;place-items:center;margin-bottom:20px}
+.quem h3{font-size:1.35rem;font-weight:600;margin-bottom:10px}
+.quem p{color:var(--cinza);font-weight:600}
+@media(max-width:820px){.quem{grid-template-columns:1fr}}
+/* ---------- PREÇO ---------- */
+.preco-sec{background:radial-gradient(720px 460px at 50% 0%,rgba(255,190,60,.3),transparent 62%),var(--papel);border-block:1px solid var(--linha)}
+.preco-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;max-width:960px;margin:0 auto;align-items:stretch}
+.garantia-card{background:#fff;border:2px dashed var(--amarelo);border-radius:var(--raio);padding:40px 36px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
+.selo{width:118px;height:118px;border-radius:50%;background:var(--amarelo-claro);border:3px solid var(--amarelo);display:grid;place-items:center;text-align:center;font-family:"Fredoka",sans-serif;color:var(--marinho);transform:rotate(-6deg)}
+.selo .dias{font-size:2.2rem;font-weight:700;line-height:1}
+.selo small{font-weight:700;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase}
+.garantia-card h3{font-size:1.5rem;font-weight:600}
+.garantia-card p{color:var(--cinza);font-weight:600}
+.preco-card{background:var(--marinho);border-radius:var(--raio);padding:42px 38px;color:#DCE8F2;box-shadow:var(--sombra);position:relative;overflow:hidden}
+.preco-card::before{content:"Aa";position:absolute;right:-14px;top:-38px;font-family:"Fredoka",sans-serif;font-size:9rem;font-weight:700;color:rgba(255,255,255,.06)}
+.preco-card h3{color:#fff;font-size:1.5rem;font-weight:600}
+.preco-card ul{list-style:none;margin:22px 0;display:grid;gap:11px;font-weight:700}
+.preco-card li{display:flex;gap:11px;align-items:flex-start}
+.preco-card .ok{flex:none;width:24px;height:24px;border-radius:50%;background:rgba(255,190,60,.22);display:grid;place-items:center;margin-top:1px}
+.preco-card .valor{font-family:"Fredoka",sans-serif;font-size:3.4rem;font-weight:700;color:#fff;line-height:1}
+.preco-card .valor small{font-size:1.1rem;color:#B9CBDC}
+.preco-card .btn{width:100%;margin-top:22px}
+.pagamentos{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.pagamentos span{border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:6px 14px;font-weight:800;font-size:.86rem}
+@media(max-width:820px){.preco-grid{grid-template-columns:1fr}}
+/* ---------- FAQ ---------- */
+.faq{max-width:800px;margin:0 auto;display:grid;gap:14px}
+.faq details{background:#fff;border:1px solid var(--linha);border-radius:18px;padding:22px 26px}
+.faq summary{list-style:none;cursor:pointer;font-family:"Fredoka",sans-serif;font-weight:600;color:var(--marinho);font-size:1.14rem;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:34px;height:34px;border-radius:50%;background:var(--amarelo-claro);display:grid;place-items:center;font-size:1.3rem;color:var(--marinho)}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--cinza);font-weight:600;margin-top:12px}
+/* ---------- FINAL / RODAPÉ ---------- */
+.final{background:linear-gradient(160deg,var(--marinho),var(--marinho2));color:#DCE8F2;text-align:center;position:relative;overflow:hidden}
+.final h2{color:#fff;font-size:clamp(2.1rem,5vw,3.2rem);font-weight:600;max-width:760px;margin:0 auto 16px}
+.final p{max-width:620px;margin:0 auto 34px;font-weight:600}
+.final .letras{position:absolute;inset:0;opacity:.07;font-family:"Fredoka",sans-serif;font-weight:700;color:#fff;pointer-events:none}
+.final .letras span{position:absolute}
+footer{background:var(--marinho2);color:#9FB4C7;padding:44px 0 110px;text-align:center;font-weight:600}
+footer strong{color:#fff;font-family:"Fredoka",sans-serif}
 footer a{color:#fff}
-footer strong{color:#fff}
-@media(max-width:560px){.btn{display:block;width:100%}.hero{padding-top:32px}section{padding:34px 0}}
+/* ---------- CTA FIXO MOBILE ---------- */
+.cta-fixo{display:none}
+@media(max-width:720px){
+  .cta-fixo{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:60;background:#fff;border-radius:20px;box-shadow:0 18px 44px rgba(20,50,79,.3);padding:12px 12px 12px 20px;align-items:center;gap:14px}
+  .cta-fixo .v{font-family:"Fredoka",sans-serif;font-weight:700;color:var(--marinho);font-size:1.3rem;line-height:1}
+  .cta-fixo small{display:block;color:var(--cinza);font-weight:800;font-size:.74rem}
+  .cta-fixo .btn{flex:1;padding:15px 10px;font-size:1.05rem}
+}
+/* ---------- LIGHTBOX / REVEAL ---------- */
+.lightbox{position:fixed;inset:0;background:rgba(14,39,64,.9);z-index:100;display:none;place-items:center;padding:24px;cursor:zoom-out}
+.lightbox.aberto{display:grid}
+.lightbox img{max-height:90vh;border-radius:14px;box-shadow:var(--sombra)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visivel{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
-<div class="topo">FICHAS EM PDF • PRONTO PARA IMPRIMIR • 1º AO 6º ANO</div>
 
-<header class="hero wrap">
-  <div class="pontos"><span style="background:var(--amarelo)"></span><span style="background:var(--coral)"></span><span style="background:var(--teal)"></span><span style="background:var(--marinho)"></span></div>
-  <h1>Letra Bonita em Casa</h1>
-  <p class="sub">Fichas em PDF prontas para imprimir para a criança treinar a letra cursiva em casa, do 1º ao 6º ano, com treinos curtos de 10 a 15 minutos.</p>
-  <img class="capa" src="assets/capa.jpg" alt="Capa do Letra Bonita em Casa, com páginas de fichas de caligrafia">
-  <p class="preco">R$ 19,90<small>pagamento único • Pix ou cartão</small></p>
-  <a class="btn compra" href="https://pay.kiwify.com.br/NQfPnLB">Quero as fichas agora</a><br>
-  <span class="selo">10 a 15 minutos por dia • acesso imediato</span>
+<nav>
+  <div class="wrap nav-in">
+    <a class="logo" href="#topo"><span class="aa">Aa</span><span><strong>Letra Bonita em Casa</strong><small>Caligrafia cursiva • PDF</small></span></a>
+    <div class="nav-links">
+      <a href="#metodo">O método</a><a href="#por-dentro">Por dentro</a>
+      <a href="#modulos">Módulos</a><a href="#duvidas">Dúvidas</a>
+    </div>
+    <a class="btn compra nav-cta" href="https://pay.kiwify.com.br/NQfPnLB">Quero as fichas</a>
+  </div>
+</nav>
+
+<header class="hero" id="topo">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Fichas em PDF • 1º ao 6º ano</span>
+      <h1>A letra cursiva do seu filho, <span class="marca">bonita e legível<svg viewBox="0 0 300 14" preserveAspectRatio="none"><path d="M3 10 Q 75 2 150 8 T 297 6" fill="none" stroke="#FFBE3C" stroke-width="6" stroke-linecap="round"/></svg></span>, treinando em casa</h1>
+      <p class="lead">15 fichas prontas para imprimir, com treino guiado do traço à frase. Sem tela, sem você precisar montar material: é imprimir e treinar 10 a 15 minutos por dia.</p>
+      <ul class="checks">
+        <li><span class="ok"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#128C9B" stroke-width="3.4" stroke-linecap="round"><path d="M4 12.5 9.5 18 20 6"/></svg></span>Letras pontilhadas para cobrir, até sair sozinha</li>
+        <li><span class="ok"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#128C9B" stroke-width="3.4" stroke-linecap="round"><path d="M4 12.5 9.5 18 20 6"/></svg></span>Plano de 7 dias + desafio de 30 dias inclusos</li>
+        <li><span class="ok"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#128C9B" stroke-width="3.4" stroke-linecap="round"><path d="M4 12.5 9.5 18 20 6"/></svg></span>Imprima quantas vezes quiser, em folha A4 comum</li>
+      </ul>
+      <div class="hero-cta">
+        <a class="btn compra" href="https://pay.kiwify.com.br/NQfPnLB">Quero as fichas agora
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <div class="preco-hero"><span class="valor">R$ 19,90</span><small>pagamento único • Pix ou cartão</small></div>
+      </div>
+      <div class="trust">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg>Acesso imediato</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>Garantia de 7 dias</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Checkout seguro Kiwify</div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="folha folha-atras"><img src="assets/previa-letras.jpg" alt="Página de letras pontilhadas do material"></div>
+      <div class="folha folha-frente"><img src="assets/capa.jpg" alt="Capa do Letra Bonita em Casa"></div>
+      <div class="badge badge-1"><span class="ic" style="background:var(--amarelo-claro)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B97E00" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span><span>10 a 15 min<small>por dia, sem briga</small></span></div>
+      <div class="badge badge-2"><span class="ic" style="background:var(--teal-claro)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#128C9B" stroke-width="2.4" stroke-linecap="round"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/></svg></span><span>15 fichas em PDF<small>3 módulos completos</small></span></div>
+      <div class="badge badge-3"><span class="ic" style="background:#FFE7E7"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E04444" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 21l5-2.6L17 21l-1.5-7"/></svg></span><span>Certificado<small>ao concluir o desafio</small></span></div>
+    </div>
+  </div>
 </header>
 
-<section class="wrap">
-  <h2>Para quem é</h2>
-  <p class="lead">Treino guiado, do traço à frase, sem a criança precisar de tela.</p>
-  <div class="cards">
-    <div class="card"><h3>Para a criança</h3><p>Letra tremida, irregular ou difícil de ler? As fichas pontilhadas guiam a mão até a letra sair sozinha, no ritmo dela.</p></div>
-    <div class="card"><h3>Para pais e responsáveis</h3><p>Material pronto para imprimir e treinar em casa, com plano de 7 dias e desafio de 30 dias. Você não precisa montar nada.</p></div>
-    <div class="card"><h3>Para professores</h3><p>Fichas organizadas por etapa, do teste rápido ao certificado, para usar em sala ou mandar como tarefa.</p></div>
-  </div>
-</section>
+<div class="faixa" aria-hidden="true"><div class="faixa-in">
+  <span>Letras pontilhadas <i>★</i> Sílabas e palavras <i>★</i> Frases para copiar <i>★</i> Ditado guiado <i>★</i> Desafio de 30 dias <i>★</i> Certificado <i>★</i></span>
+  <span>Letras pontilhadas <i>★</i> Sílabas e palavras <i>★</i> Frases para copiar <i>★</i> Ditado guiado <i>★</i> Desafio de 30 dias <i>★</i> Certificado <i>★</i></span>
+</div></div>
 
-<section class="wrap">
-  <h2>Veja por dentro</h2>
-  <p class="lead">Páginas reais das fichas que você recebe.</p>
-  <div class="cards">
-    <figure class="previa"><img src="assets/previa-letras.jpg" alt="Página com letras minúsculas pontilhadas para cobrir"><figcaption>Letras pontilhadas para cobrir</figcaption></figure>
-    <figure class="previa"><img src="assets/previa-tracos.jpg" alt="Página de traços de aquecimento para caligrafia"><figcaption>Traços de aquecimento</figcaption></figure>
-    <figure class="previa"><img src="assets/previa-certificado.jpg" alt="Certificado de conclusão do Letra Bonita em Casa"><figcaption>Certificado de conclusão</figcaption></figure>
-  </div>
-</section>
-
-<section class="wrap">
-  <h2>O que você recebe</h2>
-  <p class="lead">15 fichas em PDF, formato A4, em 3 módulos.</p>
-  <div class="cards">
-    <div class="card"><span class="num">1</span><h3>Comece hoje</h3><ul>
-      <li>Teste rápido da letra</li><li>Postura e pegada do lápis</li><li>Traços que preparam para a cursiva</li>
-      <li>Vogais pontilhadas</li><li>Plano de treino de 7 dias</li></ul></div>
-    <div class="card coral"><span class="num">2</span><h3>Treino principal</h3><ul>
-      <li>Letras minúsculas de A a Z</li><li>Letras maiúsculas de A a Z</li><li>Sílabas e palavras do dia a dia</li>
-      <li>Frases para copiar</li><li>Pequenos textos</li></ul></div>
-    <div class="card"><span class="num">3</span><h3>Manter e avançar</h3><ul>
-      <li>Frases para copiar com capricho</li><li>Ditado guiado com gabarito</li><li>Letra bonita nas tarefas da escola</li>
-      <li>Desafio de 30 dias</li><li>Certificado de conclusão</li></ul></div>
-  </div>
-  <p style="text-align:center"><a class="btn compra" href="https://pay.kiwify.com.br/NQfPnLB">Quero as fichas agora</a></p>
-</section>
-
-<section class="faixa">
+<section id="metodo">
   <div class="wrap">
-    <h2>Como você recebe</h2>
-    <p class="lead">Sem espera e sem envio físico.</p>
-    <div class="passos">
-      <div class="passo"><span class="num">1</span><p>Você paga no checkout seguro da Kiwify, no Pix ou no cartão.</p></div>
-      <div class="passo"><span class="num">2</span><p>O acesso chega por e-mail, na área de membros, logo após a confirmação.</p></div>
-      <div class="passo"><span class="num">3</span><p>Baixe, imprima em folha A4 comum e treine no seu ritmo, quantas vezes quiser.</p></div>
+    <div class="sec-head reveal">
+      <span class="eyebrow">Você reconhece isso?</span>
+      <h2>Letra tremida não se resolve com bronca. Se resolve com treino guiado.</h2>
+      <p>A maioria das crianças não tem “letra feia”: tem falta de prática orientada, na ordem certa.</p>
+    </div>
+    <div class="duas">
+      <div class="painel dor reveal">
+        <h3>Sinais comuns</h3>
+        <ul>
+          <li><span class="sinal">✕</span>Letra irregular, difícil de ler, mistura maiúscula no meio da palavra</li>
+          <li><span class="sinal">✕</span>Cansa rápido, aperta o lápis e reclama de dor na mão</li>
+          <li><span class="sinal">✕</span>Copia devagar e fica para trás nas tarefas da escola</li>
+          <li><span class="sinal">✕</span>Você quer ajudar, mas não sabe por onde começar nem tem material</li>
+        </ul>
+      </div>
+      <div class="painel metodo reveal">
+        <h3>O método das fichas</h3>
+        <ul>
+          <li><span class="sinal">1</span>Começa pelo corpo: postura, pegada do lápis e traços de aquecimento</li>
+          <li><span class="sinal">2</span>Letras pontilhadas para cobrir, depois sílabas, palavras e frases</li>
+          <li><span class="sinal">3</span>Treinos curtos com plano pronto: 7 dias para engrenar, 30 para firmar</li>
+          <li><span class="sinal">4</span>Fecha com ditado, revisão e certificado para a criança se orgulhar</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="wrap">
-  <div class="garantia">
-    <strong>7 dias de garantia</strong>
-    <p style="margin-top:10px;color:var(--cinza)">Se não for para você, peça o reembolso dentro do prazo pelo e-mail <a href="mailto:letrabonitaemcasa@gmail.com">letrabonitaemcasa@gmail.com</a>.</p>
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Simples de usar</span>
+      <h2>Do pagamento à primeira ficha em minutos</h2>
+    </div>
+    <div class="passos">
+      <div class="passo reveal"><div class="n">01</div><h3>Receba na hora</h3><p>Pagou no Pix ou cartão, o acesso chega por e-mail na área de membros. Sem espera, sem frete.</p></div>
+      <div class="passo reveal"><div class="n">02</div><h3>Imprima em casa</h3><p>Baixe os PDFs e imprima em folha A4 comum. Pode reimprimir a mesma ficha quantas vezes precisar.</p></div>
+      <div class="passo reveal"><div class="n">03</div><h3>Treine 10–15 min</h3><p>Siga o plano do dia, sem tela e sem montar atividade. Constância curta vence maratona rara.</p></div>
+    </div>
   </div>
 </section>
 
-<section class="wrap">
-  <h2>Resumo do pacote</h2>
-  <ul class="resumo">
-    <li>Módulo 1 — Comece hoje (5 fichas)</li>
-    <li>Módulo 2 — Treino principal (5 fichas)</li>
-    <li>Módulo 3 — Manter e avançar (5 fichas)</li>
-    <li>Certificado de conclusão</li>
-    <li>Acesso imediato em PDF, para imprimir quantas vezes quiser</li>
-  </ul>
+<section class="galeria-sec" id="por-dentro">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Veja por dentro</span>
+      <h2>Páginas reais do material</h2>
+      <p>Nada de imagem ilustrativa: é exatamente o que você vai imprimir.</p>
+    </div>
+    <div class="galeria">
+      <figure class="fig reveal"><div class="img"><img src="assets/previa-letras.jpg" alt="Página com letras minúsculas pontilhadas para cobrir"></div>
+        <figcaption><strong>Letras pontilhadas</strong><span>A criança cobre o tracejado até a mão memorizar o desenho da letra.</span></figcaption></figure>
+      <figure class="fig reveal"><div class="img"><img src="assets/previa-tracos.jpg" alt="Página de traços de aquecimento para caligrafia"></div>
+        <figcaption><strong>Traços de aquecimento</strong><span>Prepara a mão e a coordenação antes de entrar nas letras.</span></figcaption></figure>
+      <figure class="fig reveal"><div class="img"><img src="assets/previa-certificado.jpg" alt="Certificado de conclusão do Letra Bonita em Casa"></div>
+        <figcaption><strong>Certificado de conclusão</strong><span>Para imprimir, assinar e comemorar a conquista no fim do desafio.</span></figcaption></figure>
+    </div>
+    <p class="micro dica">Toque numa página para ampliar</p>
+  </div>
 </section>
 
-<section class="wrap final">
-  <h2>Comece hoje</h2>
-  <img class="capa" src="assets/capa.jpg" alt="Capa do Letra Bonita em Casa">
-  <p class="preco">R$ 19,90<small>pagamento único • Pix ou cartão</small></p>
-  <a class="btn compra" href="https://pay.kiwify.com.br/NQfPnLB">Quero as fichas agora</a>
-  <p style="margin-top:20px;color:var(--cinza)">Formas de pagamento: <strong>Pix e cartão de crédito</strong>, pelo checkout seguro da Kiwify.</p>
+<section id="modulos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">O que você recebe</span>
+      <h2>3 módulos, 15 fichas, um caminho só</h2>
+      <p>Cada módulo prepara o próximo. Toque para ver o conteúdo de cada um.</p>
+    </div>
+    <div class="modulos">
+      <details class="mod reveal" open>
+        <summary><span class="num">1</span><span><h3>Comece hoje</h3><p>5 fichas • a base certa antes de treinar letra</p></span>
+          <span class="seta"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+        <div class="corpo"><ul>
+          <li>Teste rápido da letra — descubra de onde partir</li>
+          <li>Postura e pegada do lápis sem dor na mão</li>
+          <li>Traços que preparam para a cursiva</li>
+          <li>Vogais pontilhadas para cobrir</li>
+          <li>Plano de treino de 7 dias, dia a dia</li>
+        </ul></div>
+      </details>
+      <details class="mod reveal">
+        <summary><span class="num">2</span><span><h3>Treino principal</h3><p>5 fichas • o coração do método</p></span>
+          <span class="seta"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+        <div class="corpo"><ul>
+          <li>Letras minúsculas de A a Z, pontilhadas</li>
+          <li>Letras maiúsculas de A a Z</li>
+          <li>Sílabas e palavras do dia a dia</li>
+          <li>Frases para copiar com capricho</li>
+          <li>Pequenos textos para ganhar ritmo</li>
+        </ul></div>
+      </details>
+      <details class="mod reveal">
+        <summary><span class="num">3</span><span><h3>Manter e avançar</h3><p>5 fichas • da ficha para a tarefa da escola</p></span>
+          <span class="seta"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span></summary>
+        <div class="corpo"><ul>
+          <li>Frases para copiar com capricho</li>
+          <li>Ditado guiado com gabarito</li>
+          <li>Letra bonita nas tarefas da escola</li>
+          <li>Desafio de 30 dias</li>
+          <li>Revisão final e certificado de conclusão</li>
+        </ul></div>
+      </details>
+    </div>
+  </div>
 </section>
 
-<section class="wrap">
-  <h2>Perguntas frequentes</h2>
-  <details><summary>Para qual idade é?</summary><p>Crianças do 1º ao 6º ano, ou qualquer criança começando a letra cursiva.</p></details>
-  <details><summary>Preciso imprimir?</summary><p>Sim, as fichas foram feitas para imprimir em folha A4 comum e treinar com lápis. Você pode imprimir de novo sempre que quiser.</p></details>
-  <details><summary>Como recebo?</summary><p>Por e-mail, logo após a confirmação do pagamento, com acesso à área de membros.</p></details>
-  <details><summary>Quanto tempo por dia?</summary><p>Treinos curtos de 10 a 15 minutos, com plano de 7 dias e desafio de 30 dias inclusos.</p></details>
-  <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia para pedir reembolso pelo e-mail letrabonitaemcasa@gmail.com.</p></details>
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="bento">
+      <div class="stat a reveal"><div class="big">15</div><p>fichas em PDF, formato A4</p></div>
+      <div class="stat b reveal"><div class="big">3</div><p>módulos em ordem de evolução</p></div>
+      <div class="stat c reveal"><div class="big">30</div><p>dias de desafio para firmar o hábito</p></div>
+      <div class="stat d reveal"><div class="big">∞</div><p>impressões, sem custo extra</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Para quem é</span>
+      <h2>Feito para a rotina real da família</h2>
+    </div>
+    <div class="quem">
+      <div class="card reveal"><span class="ic" style="background:var(--amarelo-claro)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#B97E00" stroke-width="2.2" stroke-linecap="round"><path d="M17 3l4 4L9 19l-5 1 1-5L17 3z"/></svg></span>
+        <h3>Para a criança</h3><p>Treino curto, com começo, meio e certificado no fim. Progresso visível a cada ficha, sem tela e sem pressão.</p></div>
+      <div class="card reveal"><span class="ic" style="background:var(--teal-claro)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#128C9B" stroke-width="2.2" stroke-linecap="round"><path d="M3 11l9-7 9 7"/><path d="M5 9.5V21h14V9.5"/></svg></span>
+        <h3>Para pais e responsáveis</h3><p>Material pronto e plano dia a dia. Você imprime, senta junto 10 minutos e acompanha a evolução de perto.</p></div>
+      <div class="card reveal"><span class="ic" style="background:#FFE7E7"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#E04444" stroke-width="2.2" stroke-linecap="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5z"/><path d="M4 19a2 2 0 0 1 2-2h13"/></svg></span>
+        <h3>Para professores</h3><p>Fichas organizadas por etapa para usar em sala, reforço ou tarefa de casa, do teste rápido ao certificado.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="preco-sec" id="preco">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Investimento</span>
+      <h2>Menos que um lanche, para usar o ano todo</h2>
+      <p>Pagamento único. Sem mensalidade, sem renovação, sem pegadinha.</p>
+    </div>
+    <div class="preco-grid">
+      <div class="garantia-card reveal">
+        <div class="selo"><span><span class="dias">7</span><br><small>dias de<br>garantia</small></span></div>
+        <h3>Você testa sem risco</h3>
+        <p>Se não for para você, peça o reembolso dentro de 7 dias pelo e-mail <a href="mailto:letrabonitaemcasa@gmail.com">letrabonitaemcasa@gmail.com</a> e devolvemos seu investimento.</p>
+      </div>
+      <div class="preco-card reveal">
+        <h3>Letra Bonita em Casa — completo</h3>
+        <ul>
+          <li><span class="ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#FFBE3C" stroke-width="3.4" stroke-linecap="round"><path d="M4 12.5 9.5 18 20 6"/></svg></span>Módulo 1 — Comece hoje (5 fichas)</li>
+          <li><span class="ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#FFBE3C" stroke-width="3.4" stroke-linecap="round"><path d="M4 12.5 9.5 18 20 6"/></svg></span>Módulo 2 — Treino principal (5 fichas)</li>
+          <li><span class="ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#FFBE3C" stroke-width="3.4" stroke-linecap="round"><path d="M4 12.5 9.5 18 20 6"/></svg></span>Módulo 3 — Manter e avançar (5 fichas)</li>
+          <li><span class="ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#FFBE3C" stroke-width="3.4" stroke-linecap="round"><path d="M4 12.5 9.5 18 20 6"/></svg></span>Plano de 7 dias + desafio de 30 dias</li>
+          <li><span class="ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#FFBE3C" stroke-width="3.4" stroke-linecap="round"><path d="M4 12.5 9.5 18 20 6"/></svg></span>Certificado de conclusão</li>
+          <li><span class="ok"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#FFBE3C" stroke-width="3.4" stroke-linecap="round"><path d="M4 12.5 9.5 18 20 6"/></svg></span>Acesso imediato, imprima quantas vezes quiser</li>
+        </ul>
+        <div class="valor">R$ 19,90 <small>único</small></div>
+        <a class="btn compra" href="https://pay.kiwify.com.br/NQfPnLB">Quero as fichas agora
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <div class="pagamentos"><span>Pix</span><span>Cartão de crédito</span><span>Checkout seguro Kiwify</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="duvidas">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Perguntas frequentes</span>
+      <h2>Antes de começar</h2>
+    </div>
+    <div class="faq">
+      <details class="reveal"><summary>Para qual idade é?</summary><p>Crianças do 1º ao 6º ano, ou qualquer criança começando a letra cursiva. O teste rápido da primeira ficha mostra de onde partir.</p></details>
+      <details class="reveal"><summary>Preciso imprimir?</summary><p>Sim. As fichas foram feitas para imprimir em folha A4 comum e treinar com lápis — é o movimento da mão no papel que fixa a letra. Você pode imprimir de novo sempre que quiser.</p></details>
+      <details class="reveal"><summary>Como recebo o material?</summary><p>Por e-mail, logo após a confirmação do pagamento, com acesso à área de membros onde estão os 3 módulos em PDF.</p></details>
+      <details class="reveal"><summary>Quanto tempo por dia?</summary><p>Treinos curtos de 10 a 15 minutos. O material já traz um plano de 7 dias para começar e um desafio de 30 dias para firmar o hábito.</p></details>
+      <details class="reveal"><summary>Serve para mais de um filho?</summary><p>Sim. Como você pode imprimir quantas vezes quiser, o mesmo material atende irmãos e pode ser refeito quando a criança avançar.</p></details>
+      <details class="reveal"><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia para pedir reembolso pelo e-mail letrabonitaemcasa@gmail.com, sem burocracia.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="letras" aria-hidden="true">
+    <span style="left:4%;top:8%;font-size:7rem">a</span><span style="right:6%;top:14%;font-size:5rem">B</span>
+    <span style="left:12%;bottom:6%;font-size:4.5rem">m</span><span style="right:14%;bottom:10%;font-size:6rem">z</span>
+  </div>
+  <div class="wrap reveal" style="position:relative">
+    <h2>Daqui a 30 dias, a letra pode ser outra.</h2>
+    <p>Comece hoje com o plano de 7 dias e veja a diferença ficha a ficha — por R$ 19,90, com garantia de 7 dias.</p>
+    <a class="btn compra" href="https://pay.kiwify.com.br/NQfPnLB">Quero as fichas agora
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+  </div>
 </section>
 
 <footer>
@@ -174,6 +479,13 @@ footer strong{color:#fff}
   Suporte: <a href="mailto:letrabonitaemcasa@gmail.com">letrabonitaemcasa@gmail.com</a><br>
   Produto digital em PDF, sem envio físico.
 </footer>
+
+<div class="cta-fixo">
+  <div><span class="v">R$ 19,90</span><small>único • Pix ou cartão</small></div>
+  <a class="btn compra" href="https://pay.kiwify.com.br/NQfPnLB">Quero as fichas</a>
+</div>
+
+<div class="lightbox" id="lightbox"><img alt="Página ampliada do material"></div>
 
 <script>
 // Repassa utm_* e fbclid da página para o checkout da Kiwify.
@@ -186,6 +498,24 @@ footer strong{color:#fff}
   document.querySelectorAll('a.compra').forEach(function(a){
     a.href = a.href + (a.href.indexOf('?') === -1 ? '?' : '&') + qs;
   });
+})();
+// Ampliar páginas da galeria.
+(function(){
+  var lb = document.getElementById('lightbox'), img = lb.querySelector('img');
+  document.querySelectorAll('.fig').forEach(function(f){
+    f.addEventListener('click', function(){ img.src = f.querySelector('img').src; lb.classList.add('aberto'); });
+  });
+  lb.addEventListener('click', function(){ lb.classList.remove('aberto'); });
+})();
+// Animação de entrada das seções.
+(function(){
+  if(!('IntersectionObserver' in window)) {
+    document.querySelectorAll('.reveal').forEach(function(e){e.classList.add('visivel');}); return;
+  }
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('visivel'); io.unobserve(e.target); } });
+  }, {threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(e){ io.observe(e); });
 })();
 </script>
 </body>
